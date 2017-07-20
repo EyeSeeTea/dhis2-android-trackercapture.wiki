@@ -65,7 +65,45 @@ Here we will describe the API calls the app is doing against the server
 
 # Login:
 
-
-
+https://play.dhis2.org/android-previous1/api/23/me/?fields=id,created,lastUpdated,name,displayName,firstName,surname,gender,birthday,introduction,education,employer,interests,jobTitle,languages,email,phoneNumber,teiSearchOrganisationUnits[id],organisationUnits[id]
 
 # Pull metadata:
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+ https://play.dhis2.org/android-previous1/api/me?fields=organisationUnits[id,displayName,programs[id]],userCredentials[userRoles[programs[id]]],teiSearchOrganisationUnits
+
+---
+
+For each programs
+
+Program uid: q04UBOqq3rp
+
+https://play.dhis2.org/android-previous1/api/programs/q04UBOqq3rp?fields=*,trackedEntity[*],programIndicators[*],programStages[*,!dataEntryForm,program[id],programIndicators[*],programStageSections[*,programStageDataElements[*,programStage[id],dataElement[*,id,attributeValues[*,attribute[*]],optionSet[id]]],programIndicators[*]],programStageDataElements[*,programStage[id],dataElement[*,optionSet[id]]]],programTrackedEntityAttributes[*,trackedEntityAttribute[*]],!organisationUnits
+
+---
+
+https://play.dhis2.org/android-previous1/api/optionSets?paging=false&fields=*,options[*]
+
+https://play.dhis2.org/android-previous1/api/constants?paging=false&fields=[:all]
+
+https://play.dhis2.org/android-previous1/api/programRules?paging=false&fields=[:all]
+
+https://play.dhis2.org/android-previous1/api/programRuleVariables?paging=false&fields=[:all]
+
+https://play.dhis2.org/android-previous1/api/programRuleActions?paging=false&fields=[:all]
+
+https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fields=[:all]
+
+---
+
+For each trackedEntityAttribute with true generated field.:
+
+Params:
+
+trackedEntityAttribute uid : xs8A6tQJY0s
+
+https://play.dhis2.org/android-previous1/api/trackedEntityAttributes/xs8A6tQJY0s/generateAndReserve?numberToReserve=100
+
+---
+
