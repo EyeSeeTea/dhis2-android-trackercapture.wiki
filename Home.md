@@ -161,5 +161,45 @@ https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fiel
 https://play.dhis2.org/android-previous1/api/system/info/
 
 
+# Search TrackedEntityAttribute
 
+Only one call.
+
+ https://play.dhis2.org/android-previous1/api/trackedEntityInstances?skipPaging=true&ouMode=ACCESSIBLE&ou=DiszpKrYNg8&filter=w75KJ2mc4zz:LIKE:ina&filter=cejWyOfXge6:EQ:Male&program=IpHINAT79UW
+
+You can add more filters, the format is:
+
+filter=UID:EQ:VALUE&UID2:EQ:VALUE2
+
+Or without filters:
+
+https://play.dhis2.org/android-previous1/api/trackedEntityInstances?skipPaging=true&ouMode=ACCESSIBLE&ou=DiszpKrYNg8&program=IpHINAT79UW
+
+# Pull TrackedEntityAttribute
+
+https://play.dhis2.org/android-previous1/api/system/info/
+
+ https://play.dhis2.org/android-previous1/api/trackedEntityInstances/PQfMcpmXeFE
+
+https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]
+
+---
+
+For each program:
+
+https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]
+
+---
+
+https://play.dhis2.org/android-previous1/api/system/info/
+
+https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:42:59.953Z
+
+---
+
+For each program:
+
+https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:42:59.953Z
+
+---
 
