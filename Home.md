@@ -355,6 +355,9 @@ Body:
 
 https://play.dhis2.org/android-previous1/api/enrollments/d7aXM2u7CjN?fields=created,lastUpdated
 
+
+For each event (the next two calls):
+
 ---
 
 Method Post
@@ -393,3 +396,8 @@ Body:
 ```
 
 ---
+
+https://play.dhis2.org/android-previous1/api/events/CEqJFjZsTH5?fields=created,lastUpdated
+
+---
+
