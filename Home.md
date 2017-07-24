@@ -95,7 +95,7 @@ https://play.dhis2.org/android-previous1/api/23/me/?fields=id,created,lastUpdate
 
 For each programs
 
-Program uid: q04UBOqq3rp
+Example Program uid: q04UBOqq3rp
 
 https://play.dhis2.org/android-previous1/api/programs/q04UBOqq3rp?fields=*,trackedEntity[*],programIndicators[*],programStages[*,!dataEntryForm,program[id],programIndicators[*],programStageSections[*,programStageDataElements[*,programStage[id],dataElement[*,id,attributeValues[*,attribute[*]],optionSet[id]]],programIndicators[*]],programStageDataElements[*,programStage[id],dataElement[*,optionSet[id]]]],programTrackedEntityAttributes[*,trackedEntityAttribute[*]],!organisationUnits
 
@@ -117,9 +117,7 @@ https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fiel
 
 For each trackedEntityAttribute with true generated field.:
 
-Params:
-
-trackedEntityAttribute uid : xs8A6tQJY0s
+Example trackedEntityAttribute uid : xs8A6tQJY0s
 
 https://play.dhis2.org/android-previous1/api/trackedEntityAttributes/xs8A6tQJY0s/generateAndReserve?numberToReserve=100
 
@@ -138,9 +136,13 @@ https://play.dhis2.org/android-previous1/api/me?fields=organisationUnits[id,disp
 
 for each program:
 
+Example program uid: uy2gU8kT1jF
+
 https://play.dhis2.org/android-previous1/api/programs/uy2gU8kT1jF?fields=*,trackedEntity[*],programIndicators[*],programStages[*,!dataEntryForm,program[id],programIndicators[*],programStageSections[*,programStageDataElements[*,programStage[id],dataElement[*,id,attributeValues[*,attribute[*]],optionSet[id]]],programIndicators[*]],programStageDataElements[*,programStage[id],dataElement[*,optionSet[id]]]],programTrackedEntityAttributes[*,trackedEntityAttribute[*]],!organisationUnits
 
 https://play.dhis2.org/android-previous1/api/optionSets?paging=false&fields=*,options[*]
+
+Example last updated local date: 2017-07-20T23:58:52.961Z
 
 https://play.dhis2.org/android-previous1/api/constants?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-20T23:58:52.961Z
 
@@ -165,6 +167,10 @@ https://play.dhis2.org/android-previous1/api/me?fields=organisationUnits[id,disp
 
 for each program:
 
+Example programs uid: uy2gU8kT1jF
+
+Example last updated local date: 2017-07-21T00:22:15.130Z
+
 https://play.dhis2.org/android-previous1/api/programs/uy2gU8kT1jF?fields=*,trackedEntity[*],programIndicators[*],programStages[*,!dataEntryForm,program[id],programIndicators[*],programStageSections[*,programStageDataElements[*,programStage[id],dataElement[*,id,attributeValues[*,attribute[*]],optionSet[id]]],programIndicators[*]],programStageDataElements[*,programStage[id],dataElement[*,optionSet[id]]]],programTrackedEntityAttributes[*,trackedEntityAttribute[*]],!organisationUnits&filter=lastUpdated:gt:2017-07-21T00:22:15.130Z
 
  https://play.dhis2.org/android-previous1/api/optionSets?paging=false&fields=*,options[*]&filter=lastUpdated:gt:2017-07-21T00:22:15.130Z
@@ -185,7 +191,13 @@ continue with the tracked entity instance sync. [here](https://github.com/EyeSee
 
 # Search TrackedEntityAttribute
 
-Only one call.
+Only one call filtered by program, organisation unit, and attributevalues:
+
+Example organisation unit uid: DiszpKrYNg8
+
+Example program uid: IpHINAT79UW
+
+Example filters: dataelement cejWyOfXge6 value Male
 
  https://play.dhis2.org/android-previous1/api/trackedEntityInstances?skipPaging=true&ouMode=ACCESSIBLE&ou=DiszpKrYNg8&filter=w75KJ2mc4zz:LIKE:ina&filter=cejWyOfXge6:EQ:Male&program=IpHINAT79UW
 
@@ -201,7 +213,11 @@ https://play.dhis2.org/android-previous1/api/trackedEntityInstances?skipPaging=t
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
+Example trackedEntityInstance uid: PQfMcpmXeFE
+
  https://play.dhis2.org/android-previous1/api/trackedEntityInstances/PQfMcpmXeFE
+
+Example trackedEntityInstance uid: PQfMcpmXeFE
 
 https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]
 
@@ -209,17 +225,32 @@ https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=
 
 For each program:
 
+Example trackedEntityInstance uid: PQfMcpmXeFE
+
+Example program uid: IpHINAT79UW
+
 https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]
 
 ---
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
+Example trackedEntityInstance uid: PQfMcpmXeFE
+
+Example last updated local date: 2017-07-21T00:42:59.953Z
+
 https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:42:59.953Z
 
 ---
 
 For each program:
+
+Example program uid: IpHINAT79UW
+
+Example trackedEntityInstance uid: PQfMcpmXeFE
+
+Example last updated local date: 2017-07-21T00:42:59.953Z
+
 
 https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:42:59.953Z
 
@@ -230,27 +261,13 @@ https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCES
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
+---
+
+for each trackedEntityInstance:
+
+Example trackedEntityInstance uid: UtDZmrX5lSd
+
 https://play.dhis2.org/android-previous1/api/trackedEntityInstances/UtDZmrX5lSd
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=UtDZmrX5lSd&fields=[:all]
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=UtDZmrX5lSd&fields=[:all]
-
-https://play.dhis2.org/android-previous1/api/trackedEntityInstances/nRcbpL1q9KL
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=nRcbpL1q9KL&fields=[:all]
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=nRcbpL1q9KL&fields=[:all]
-
-https://play.dhis2.org/android-previous1/api/trackedEntityInstances/uhubxsfLanV
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=uhubxsfLanV&fields=[:all]
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=uhubxsfLanV&fields=[:all]
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=COMPLETED&trackedEntityInstance=uhubxsfLanV&fields=[:all]
-
-https://play.dhis2.org/android-previous1/api/trackedEntityInstances/PQfMcpmXeFE
 
 https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:45:40.599Z
 
@@ -258,35 +275,9 @@ https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCES
 
 https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=ur1Edk5Oe2n&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:45:40.599Z
 
-
 https://play.dhis2.org/android-previous1/api/system/info/
 
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=UtDZmrX5lSd&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:51:44.113Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=UtDZmrX5lSd&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:51:44.113Z
-
-https://play.dhis2.org/android-previous1/api/system/info/
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=nRcbpL1q9KL&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:51:44.113Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=nRcbpL1q9KL&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:51:44.113Z
-
-https://play.dhis2.org/android-previous1/api/system/info/
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=uhubxsfLanV&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:51:44.113Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=uhubxsfLanV&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:51:44.113Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=COMPLETED&trackedEntityInstance=uhubxsfLanV&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:51:44.113Z
-
-https://play.dhis2.org/android-previous1/api/system/info/
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:51:44.113Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:51:44.113Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=ur1Edk5Oe2n&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:51:44.113Z
-
+---
 
 # New trackedEntityInstance
 
