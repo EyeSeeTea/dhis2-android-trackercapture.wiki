@@ -164,25 +164,7 @@ https://play.dhis2.org/android-previous1/api/programRuleActions?paging=false&fie
 https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:22:15.130Z
 
 https://play.dhis2.org/android-previous1/api/system/info/
-
-Sync Tracked Entity Instances if exists:
-
- https://play.dhis2.org/android-previous1/api/trackedEntityAttributes/xs8A6tQJY0s/generateAndReserve?numberToReserve=2
-
-for each tracked Entity Instance in local DB:
-
-
- https://play.dhis2.org/android-previous1/api/trackedEntityInstances/PQfMcpmXeFE
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
-
-events for each program and tracked entity:
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
-
-Enrollments for each program and tracked entity:
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=UtDZmrX5lSd&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:57:04.046Z
+continue with the tracked entity instance sync.-
 
 # Search TrackedEntityAttribute
 
@@ -1360,3 +1342,26 @@ Body:
 
 
 And continue with this calls: https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button
+
+
+# Tracked entity instance sync
+
+
+Sync Tracked Entity Instances if exists:
+
+ https://play.dhis2.org/android-previous1/api/trackedEntityAttributes/xs8A6tQJY0s/generateAndReserve?numberToReserve=2
+
+for each tracked Entity Instance in local DB:
+
+
+ https://play.dhis2.org/android-previous1/api/trackedEntityInstances/PQfMcpmXeFE
+
+https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
+
+events for each program and tracked entity:
+
+https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
+
+Enrollments for each program and tracked entity:
+
+https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=UtDZmrX5lSd&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:57:04.046Z
