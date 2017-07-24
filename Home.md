@@ -65,14 +65,17 @@ Here we will describe the API calls the app is doing against the server
 
 </dd>
   <dd>* sync a trackedentity with some enrollments and events
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-a-trackedentity-with-some-enrollments-and-events)
 
 </dd>
   <dd>* Sync after create multiples Tei
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-after-create-multiples-tei)
 
 </dd>
   <dd>* Tracked entity instance sync
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#tracked-entity-instance-sync)
 
 </dd>
