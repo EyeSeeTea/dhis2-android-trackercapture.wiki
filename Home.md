@@ -54,9 +54,9 @@ Here we will describe the API calls the app is doing against the server
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-enrollment)
 
 </dd> 
-  <dd>* Update tracked entity attribute (swip down)
+  <dd>* Update tracked entity attribute (swipe down)
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-tracked-entity-attribute-swip-down)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-tracked-entity-attribute-swipe-down)
 
 </dd> 
   <dd>* Update event
@@ -324,6 +324,8 @@ Body:
 }
 ```
 
+Example trackedEntityInstance uid: DhNUYU7cUNG
+
 https://play.dhis2.org/android-previous1/api/trackedEntityInstances/DhNUYU7cUNG?fields=created,lastUpdated
 
 
@@ -363,8 +365,6 @@ Body:
 	"trackedEntityInstance": "DhNUYU7cUNG"
 }
 ```
-
----
 
 https://play.dhis2.org/android-previous1/api/enrollments/d7aXM2u7CjN?fields=created,lastUpdated
 
@@ -451,11 +451,11 @@ Body:
 https://play.dhis2.org/android-previous1/api/enrollments/X6lo8sMgnOS?fields=created,lastUpdated
 
 
-For each event in the trackedentityinstance and enrollemnt:
+For each event in the trackedentityinstance and enrollment:
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-event)
 
-# Update tracked entity attribute (swip down)
+# Update tracked entity attribute (swipe down)
 
 Method Put
 
@@ -1362,11 +1362,21 @@ Sync Tracked Entity Instances if exists:
 for each tracked Entity Instance in local DB:
 
 
+Example trackedEntityInstances uid: xs8A6tQJY0s 
+
+Example last updated local date: 2017-07-21T01:01:20.140Z
+
  https://play.dhis2.org/android-previous1/api/trackedEntityInstances/PQfMcpmXeFE
 
 https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
 
 events for each program and tracked entity:
+
+Example program uid: IpHINAT79UW
+
+Example trackedEntityInstances uid: xs8A6tQJY0s 
+
+Example last updated local date: 2017-07-21T01:01:20.140Z
 
 https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
 
