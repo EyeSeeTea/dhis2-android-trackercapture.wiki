@@ -64,24 +64,13 @@ Here we will describe the API calls the app is doing against the server
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-event)
 
 </dd>
-</dl>
-
-</dd>
-</dd>
   <dd>* sync a trackedentity with some enrollments and events
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-a-trackedentity-with-some-enrollments-and-events)
 
 </dd>
-</dl>
-
-</dd>
-</dd>
   <dd>* Sync after create multiples Tei
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-after-create-multiples-tei)
 
-</dd>
-</dl>
-</dd>
 </dd>
   <dd>* Tracked entity instance sync
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#tracked-entity-instance-sync)
@@ -1387,6 +1376,6 @@ events for each program and tracked entity:
 
 https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
 
-Enrollments for each program and tracked entity:
+Enrolments for each program and tracked entity:
 
 https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=UtDZmrX5lSd&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:57:04.046Z
