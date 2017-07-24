@@ -59,6 +59,11 @@ Here we will describe the API calls the app is doing against the server
   [Link]( )
 
 </dd>
+</dd>
+  <dd>* Update Tracked entity attribute
+  [Link]( )
+
+</dd>
 </dl>
 
 
@@ -400,4 +405,661 @@ Body:
 https://play.dhis2.org/android-previous1/api/events/CEqJFjZsTH5?fields=created,lastUpdated
 
 ---
+
+# Update enrollment
+
+Method: PUT
+
+url: https://play.dhis2.org/android-previous1/api/enrollments/X6lo8sMgnOS
+
+Body:
+```
+{
+	"created": "2017-07-24T08:18:40.216",
+	"lastUpdated": "2017-07-24T08:18:40.264",
+	"attributes": [{
+		"value": "ina",
+		"attribute": "w75KJ2mc4zz"
+	}, {
+		"value": "test",
+		"attribute": "zDhUuAYrxNC"
+	}, {
+		"value": "Female",
+		"attribute": "cejWyOfXge6"
+	}, {
+		"value": "6698666147",
+		"attribute": "xs8A6tQJY0s"
+	}],
+	"enrollment": "X6lo8sMgnOS",
+	"enrollmentDate": "2017-07-24T01:00:00.000Z",
+	"followup": false,
+	"orgUnit": "DiszpKrYNg8",
+	"program": "ur1Edk5Oe2n",
+	"status": "ACTIVE",
+	"trackedEntityInstance": "mc3852EoEZ5"
+}
+```
+
+https://play.dhis2.org/android-previous1/api/enrollments/X6lo8sMgnOS?fields=created,lastUpdated
+
+
+For each event in the trackedentityinstance and enrollemnt:
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-event)
+
+# Update tracked entity attribute (swip down)
+
+Method Put
+
+Url:  https://play.dhis2.org/android-previous1/api/trackedEntityInstances/mc3852EoEZ5
+
+Body:
+
+```
+{
+	"created": "2017-07-24 08:18:39.275",
+	"lastUpdated": "2017-07-24T07:18:39.326+0000",
+	"attributes": [{
+		"value": "",
+		"attribute": "A4xFHyieXys"
+	}, {
+		"value": "",
+		"attribute": "AuPLng5hLbE"
+	}, {
+		"value": "",
+		"attribute": "FO4sWYJ64LQ"
+	}, {
+		"value": "",
+		"attribute": "G7vUx908SwP"
+	}, {
+		"value": "",
+		"attribute": "GUOBQt5K2WI"
+	}, {
+		"value": "",
+		"attribute": "H9IlTX2X6SL"
+	}, {
+		"value": "",
+		"attribute": "NDXw0cluzSw"
+	}, {
+		"value": "",
+		"attribute": "OvY4VVhSDeJ"
+	}, {
+		"value": "",
+		"attribute": "P2cwLGskgxn"
+	}, {
+		"value": "",
+		"attribute": "Qo571yj6Zcn"
+	}, {
+		"value": "",
+		"attribute": "RG7uGl4w5Jq"
+	}, {
+		"value": "",
+		"attribute": "VHfUeXpawmE"
+	}, {
+		"value": "",
+		"attribute": "VqEFza8wbwA"
+	}, {
+		"value": "Female",
+		"attribute": "cejWyOfXge6"
+	}, {
+		"value": "",
+		"attribute": "kyIzQsj96BD"
+	}, {
+		"value": "",
+		"attribute": "lw1SqmMlnfh"
+	}, {
+		"value": "",
+		"attribute": "n9nUvfpTsxQ"
+	}, {
+		"value": "",
+		"attribute": "o9odfev2Ty5"
+	}, {
+		"value": "",
+		"attribute": "ruQQnf6rswq"
+	}, {
+		"value": "",
+		"attribute": "spFvx9FndA4"
+	}, {
+		"value": "ina",
+		"attribute": "w75KJ2mc4zz"
+	}, {
+		"value": "6698666147",
+		"attribute": "xs8A6tQJY0s"
+	}, {
+		"value": "test",
+		"attribute": "zDhUuAYrxNC"
+	}],
+	"orgUnit": "DiszpKrYNg8",
+	"relationships": [{
+		"displayName": null,
+		"relationship": "o51cUNONthg",
+		"trackedEntityInstanceA": "mc3852EoEZ5",
+		"trackedEntityInstanceB": "PQfMcpmXeFE"
+	}],
+	"trackedEntity": "nEenWmSyUEp",
+	"trackedEntityInstance": "mc3852EoEZ5"
+}
+```
+
+https://play.dhis2.org/android-previous1/api/trackedEntityInstances/mc3852EoEZ5?fields=created,lastUpdated
+
+Update all associated enrollments:
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-enrollment)
+
+
+Update all associated events:
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-event)
+
+
+
+# Update event:
+
+
+https://play.dhis2.org/android-previous1/api/events/YNg9AuZC5yI
+
+Method Put
+
+Url: https://play.dhis2.org/android-previous1/api/events/YNg9AuZC5yI
+
+Body:
+
+```
+{
+	"created": "2017-07-24T08:18:41.300",
+	"lastUpdated": "2017-07-24T08:18:41.300",
+	"dataValues": [{
+		"value": "PE",
+		"dataElement": "D7m8vpzxHDJ",
+		"providedElsewhere": false,
+		"storedBy": "android"
+	}],
+	"dueDate": "2017-07-24T01:00:00.000Z",
+	"enrollment": "X6lo8sMgnOS",
+	"event": "YNg9AuZC5yI",
+	"eventDate": "2017-07-24",
+	"orgUnit": "DiszpKrYNg8",
+	"program": "ur1Edk5Oe2n",
+	"programStage": "ZkbAXlQUYJG",
+	"status": "SCHEDULE",
+	"trackedEntityInstance": "mc3852EoEZ5",
+	"coordinate": {
+		"latitude": 37.421998,
+		"longitude": -122.084
+	}
+}
+```
+
+https://play.dhis2.org/android-previous1/api/events/YNg9AuZC5yI?fields=created%2ClastUpdated
+
+
+# sync a trackedentity with some enrollments and events:
+
+Method put if exist or post if no exists:
+
+https://play.dhis2.org/android-previous1/api/trackedEntityInstances/hBWcgRgJTgM
+
+Body: 
+
+```
+{
+	"created": "2017-07-24 08:35:24.02",
+	"lastUpdated": "2017-07-24T07:35:24.049+0000",
+	"attributes": [{
+		"value": "",
+		"attribute": "A4xFHyieXys"
+	}, {
+		"value": "",
+		"attribute": "Agywv2JGwuq"
+	}, {
+		"value": "",
+		"attribute": "AuPLng5hLbE"
+	}, {
+		"value": "",
+		"attribute": "FO4sWYJ64LQ"
+	}, {
+		"value": "",
+		"attribute": "G7vUx908SwP"
+	}, {
+		"value": "",
+		"attribute": "GUOBQt5K2WI"
+	}, {
+		"value": "",
+		"attribute": "H9IlTX2X6SL"
+	}, {
+		"value": "",
+		"attribute": "KmEUg2hHEtx"
+	}, {
+		"value": "",
+		"attribute": "NDXw0cluzSw"
+	}, {
+		"value": "",
+		"attribute": "OvY4VVhSDeJ"
+	}, {
+		"value": "",
+		"attribute": "P2cwLGskgxn"
+	}, {
+		"value": "",
+		"attribute": "Qo571yj6Zcn"
+	}, {
+		"value": "",
+		"attribute": "RG7uGl4w5Jq"
+	}, {
+		"value": "",
+		"attribute": "VHfUeXpawmE"
+	}, {
+		"value": "",
+		"attribute": "VqEFza8wbwA"
+	}, {
+		"value": "",
+		"attribute": "ZcBPrXKahq2"
+	}, {
+		"value": "Male",
+		"attribute": "cejWyOfXge6"
+	}, {
+		"value": "",
+		"attribute": "ciq2USN94oJ"
+	}, {
+		"value": "2017-07-24",
+		"attribute": "gHGyrwKPzej"
+	}, {
+		"value": "2017-07-24",
+		"attribute": "iESIqZ0R0R0"
+	}, {
+		"value": "",
+		"attribute": "kyIzQsj96BD"
+	}, {
+		"value": "2555",
+		"attribute": "lZGmxYbs97q"
+	}, {
+		"value": "",
+		"attribute": "lw1SqmMlnfh"
+	}, {
+		"value": "",
+		"attribute": "n9nUvfpTsxQ"
+	}, {
+		"value": "",
+		"attribute": "o9odfev2Ty5"
+	}, {
+		"value": "",
+		"attribute": "ruQQnf6rswq"
+	}, {
+		"value": "",
+		"attribute": "spFvx9FndA4"
+	}, {
+		"value": "pepe",
+		"attribute": "w75KJ2mc4zz"
+	}, {
+		"value": "9051392478",
+		"attribute": "xs8A6tQJY0s"
+	}, {
+		"value": "lusi",
+		"attribute": "zDhUuAYrxNC"
+	}],
+	"orgUnit": "DiszpKrYNg8",
+	"relationships": [{
+		"displayName": null,
+		"relationship": "o51cUNONthg",
+		"trackedEntityInstanceA": "hBWcgRgJTgM",
+		"trackedEntityInstanceB": "UtDZmrX5lSd"
+	}],
+	"trackedEntity": "nEenWmSyUEp",
+	"trackedEntityInstance": "hBWcgRgJTgM"
+}
+```
+https://play.dhis2.org/android-previous1/api/trackedEntityInstances/hBWcgRgJTgM?fields=created,lastUpdated
+
+
+Push all the enrollments in a single call:
+
+Method Post
+
+Url: https://play.dhis2.org/android-previous1/api/enrollments/
+
+Body:
+
+```
+{
+	"enrollments": [{
+		"attributes": [{
+			"value": "2555",
+			"attribute": "lZGmxYbs97q"
+		}, {
+			"value": "pepe",
+			"attribute": "w75KJ2mc4zz"
+		}, {
+			"value": "lusi",
+			"attribute": "zDhUuAYrxNC"
+		}, {
+			"value": "2017-07-24",
+			"attribute": "gHGyrwKPzej"
+		}],
+		"enrollment": "NArQampOEB2",
+		"enrollmentDate": "2017-07-24T01:00:00.000Z",
+		"followup": false,
+		"orgUnit": "DiszpKrYNg8",
+		"program": "WSGAb5XwJ3Y",
+		"status": "ACTIVE",
+		"trackedEntityInstance": "hBWcgRgJTgM"
+	}, {
+		"attributes": [{
+			"value": "pepe",
+			"attribute": "w75KJ2mc4zz"
+		}, {
+			"value": "lusi",
+			"attribute": "zDhUuAYrxNC"
+		}, {
+			"value": "2017-07-24",
+			"attribute": "iESIqZ0R0R0"
+		}],
+		"enrollment": "xDPZib3a3fP",
+		"enrollmentDate": "2017-07-24T01:00:00.000Z",
+		"followup": false,
+		"incidentDate": "2017-07-24T01:00:00.000Z",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "uy2gU8kT1jF",
+		"status": "ACTIVE",
+		"trackedEntityInstance": "hBWcgRgJTgM"
+	}, {
+		"attributes": [{
+			"value": "pepe",
+			"attribute": "w75KJ2mc4zz"
+		}, {
+			"value": "lusi",
+			"attribute": "zDhUuAYrxNC"
+		}, {
+			"value": "Male",
+			"attribute": "cejWyOfXge6"
+		}],
+		"enrollment": "XkiVRQgUkOa",
+		"enrollmentDate": "2017-07-24T01:00:00.000Z",
+		"followup": false,
+		"incidentDate": "2017-07-24T01:00:00.000Z",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "IpHINAT79UW",
+		"status": "ACTIVE",
+		"trackedEntityInstance": "hBWcgRgJTgM"
+	}]
+}
+```
+
+https://play.dhis2.org/android-previous1/api/system/info/
+
+Method Post
+
+Url: https://play.dhis2.org/android-previous1/api/events/
+
+Body:
+
+```
+{
+	"events": [{
+		"created": "2017-07-21T01:17:39.491",
+		"lastUpdated": "2017-07-21T01:17:39.491",
+		"dataValues": [{
+			"value": "23",
+			"dataElement": "UXz7xuGCEhU",
+			"providedElsewhere": false,
+			"storedBy": "android"
+		}, {
+			"value": "Red",
+			"dataElement": "utliJZmDeeC",
+			"providedElsewhere": false,
+			"storedBy": "android"
+		}],
+		"dueDate": "2017-07-20T01:00:00.000Z",
+		"enrollment": "d7aXM2u7CjN",
+		"event": "CEqJFjZsTH5",
+		"eventDate": "2017-07-21",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "uy2gU8kT1jF",
+		"programStage": "eaDHS084uMp",
+		"status": "SCHEDULE",
+		"trackedEntityInstance": "DhNUYU7cUNG",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}, {
+		"dataValues": [],
+		"dueDate": "2017-07-24T01:00:00.000Z",
+		"enrollment": "NArQampOEB2",
+		"event": "nkz9QMTloXc",
+		"eventDate": "2017-07-24",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "WSGAb5XwJ3Y",
+		"programStage": "WZbXY0S00lP",
+		"status": "SCHEDULE",
+		"trackedEntityInstance": "hBWcgRgJTgM",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}, {
+		"dataValues": [],
+		"dueDate": "2017-07-24T01:00:00.000Z",
+		"enrollment": "xDPZib3a3fP",
+		"event": "EagJAs1QzI9",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "uy2gU8kT1jF",
+		"programStage": "eaDHS084uMp",
+		"status": "SCHEDULE",
+		"trackedEntityInstance": "hBWcgRgJTgM",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}, {
+		"dataValues": [],
+		"dueDate": "2017-10-22T01:00:00.000Z",
+		"enrollment": "xDPZib3a3fP",
+		"event": "GbdLP6DB0vF",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "uy2gU8kT1jF",
+		"programStage": "grIfo3oOf4Y",
+		"status": "SCHEDULE",
+		"trackedEntityInstance": "hBWcgRgJTgM",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}, {
+		"dataValues": [],
+		"dueDate": "2018-04-30T01:00:00.000Z",
+		"enrollment": "xDPZib3a3fP",
+		"event": "RNvHrGxicbc",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "uy2gU8kT1jF",
+		"programStage": "Xgk8Wvl0jHr",
+		"status": "SCHEDULE",
+		"trackedEntityInstance": "hBWcgRgJTgM",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}, {
+		"dataValues": [],
+		"dueDate": "2018-05-10T01:00:00.000Z",
+		"enrollment": "xDPZib3a3fP",
+		"event": "kuO0AJiDUhj",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "uy2gU8kT1jF",
+		"programStage": "oRySG82BKE6",
+		"status": "SCHEDULE",
+		"trackedEntityInstance": "hBWcgRgJTgM",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}, {
+		"dataValues": [{
+			"value": "4",
+			"dataElement": "GQY2lXrypjO",
+			"providedElsewhere": false,
+			"storedBy": "android"
+		}],
+		"dueDate": "2017-07-30T01:00:00.000Z",
+		"enrollment": "XkiVRQgUkOa",
+		"event": "GKHBbsN1g5N",
+		"eventDate": "2017-07-24",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "IpHINAT79UW",
+		"programStage": "ZzYYXq4fJie",
+		"status": "SCHEDULE",
+		"trackedEntityInstance": "hBWcgRgJTgM",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}]
+}
+```
+
+In this case only one event was updated
+
+the response was:
+
+```
+ {
+ 	"httpStatus": "Conflict",
+ 	"httpStatusCode": 409,
+ 	"status": "ERROR",
+ 	"message": "An error occurred, please check import summary.",
+ 	"response": {
+ 		"responseType": "ImportSummaries",
+ 		"status": "ERROR",
+ 		"imported": 1,
+ 		"updated": 0,
+ 		"deleted": 0,
+ 		"ignored": 5,
+ 		"importOptions": {
+ 			"idSchemes": {},
+ 			"dryRun": false,
+ 			"async": false,
+ 			"importStrategy": "CREATE",
+ 			"mergeMode": "REPLACE",
+ 			"skipExistingCheck": false,
+ 			"sharing": false,
+ 			"skipNotifications": false,
+ 			"datasetAllowsPeriods": false,
+ 			"strictPeriods": false,
+ 			"strictCategoryOptionCombos": false,
+ 			"strictAttributeOptionCombos": false,
+ 			"strictOrganisationUnits": false,
+ 			"requireCategoryOptionCombo": false,
+ 			"requireAttributeOptionCombo": false
+ 		},
+ 		"importSummaries": [{
+ 			"responseType": "ImportSummary",
+ 			"status": "ERROR",
+ 			"description": "Event.trackedEntityInstance does not point to a valid tracked entity instance: DhNUYU7cUNG",
+ 			"importCount": {
+ 				"imported": 0,
+ 				"updated": 0,
+ 				"ignored": 1,
+ 				"deleted": 0
+ 			}
+ 		}, {
+ 			"responseType": "ImportSummary",
+ 			"status": "SUCCESS",
+ 			"importCount": {
+ 				"imported": 0,
+ 				"updated": 0,
+ 				"ignored": 0,
+ 				"deleted": 0
+ 			},
+ 			"reference": "nkz9QMTloXc",
+ 			"href": "https://play.dhis2.org/android-previous1/api/events/nkz9QMTloXc"
+ 		}, {
+ 			"responseType": "ImportSummary",
+ 			"status": "ERROR",
+ 			"description": "Tracked entity instance: hBWcgRgJTgM is not enrolled in program: uy2gU8kT1jF",
+ 			"importCount": {
+ 				"imported": 0,
+ 				"updated": 0,
+ 				"ignored": 1,
+ 				"deleted": 0
+ 			}
+ 		}, {
+ 			"responseType": "ImportSummary",
+ 			"status": "ERROR",
+ 			"description": "Tracked entity instance: hBWcgRgJTgM is not enrolled in program: uy2gU8kT1jF",
+ 			"importCount": {
+ 				"imported": 0,
+ 				"updated": 0,
+ 				"ignored": 1,
+ 				"deleted": 0
+ 			}
+ 		}, {
+ 			"responseType": "ImportSummary",
+ 			"status": "ERROR",
+ 			"description": "Tracked entity instance: hBWcgRgJTgM is not enrolled in program: uy2gU8kT1jF",
+ 			"importCount": {
+ 				"imported": 0,
+ 				"updated": 0,
+ 				"ignored": 1,
+ 				"deleted": 0
+ 			}
+ 		}, {
+ 			"responseType": "ImportSummary",
+ 			"status": "ERROR",
+ 			"description": "Tracked entity instance: hBWcgRgJTgM is not enrolled in program: uy2gU8kT1jF",
+ 			"importCount": {
+ 				"imported": 0,
+ 				"updated": 0,
+ 				"ignored": 1,
+ 				"deleted": 0
+ 			}
+ 		}, {
+ 			"responseType": "ImportSummary",
+ 			"status": "SUCCESS",
+ 			"importCount": {
+ 				"imported": 1,
+ 				"updated": 0,
+ 				"ignored": 0,
+ 				"deleted": 0
+ 			},
+ 			"reference": "GKHBbsN1g5N",
+ 			"href": "https://play.dhis2.org/android-previous1/api/events/GKHBbsN1g5N"
+ 		}]
+ 	}
+ }
+```
+
+In this case the events will be posted one by one.
+
+for each not pushed event:
+
+https://play.dhis2.org/android-previous1/api/events/CEqJFjZsTH5
+
+```{
+	"created": "2017-07-21T01:17:39.491",
+	"lastUpdated": "2017-07-21T01:17:39.491",
+	"dataValues": [{
+		"value": "23",
+		"dataElement": "UXz7xuGCEhU",
+		"providedElsewhere": false,
+		"storedBy": "android"
+	}, {
+		"value": "Red",
+		"dataElement": "utliJZmDeeC",
+		"providedElsewhere": false,
+		"storedBy": "android"
+	}],
+	"dueDate": "2017-07-20T01:00:00.000Z",
+	"enrollment": "d7aXM2u7CjN",
+	"event": "CEqJFjZsTH5",
+	"eventDate": "2017-07-21",
+	"orgUnit": "DiszpKrYNg8",
+	"program": "uy2gU8kT1jF",
+	"programStage": "eaDHS084uMp",
+	"status": "SCHEDULE",
+	"trackedEntityInstance": "DhNUYU7cUNG",
+	"coordinate": {
+		"latitude": null,
+		"longitude": null
+	}
+}
+```
 
