@@ -28,47 +28,39 @@ Here we will describe the API calls the app is doing against the server
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button)
 
-</dd>
-</dd>
+</dd> 
   <dd>* Search TrackedEntityAttribute
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#search-trackedentityattribute)
 
-</dd>
-</dd>
+</dd> 
   <dd>* Pull TrackedEntityAttribute
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#pull-trackedentityattribute)
 
-</dd>
-</dd>
+</dd> 
   <dd>* Pull multiple TrackedEntityAttributes in a single action.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#pull-multiple-trackedentityattributes-in-a-single-action)
 
-</dd>
-</dd>
+</dd> 
   <dd>* New trackedEntityInstance
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#new-trackedentityinstance)
 
-</dd>
-</dd>
+</dd> 
   <dd>* Update enrollment
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-enrollment)
 
-</dd>
-</dd>
+</dd> 
   <dd>* Update tracked entity attribute (swip down)
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-tracked-entity-attribute-swip-down)
 
-</dd>
-
-
-</dd>
-</dd>
+</dd> 
   <dd>* Update event
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-event)
 
 </dd>
