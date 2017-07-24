@@ -74,9 +74,9 @@ Here we will describe the API calls the app is doing against the server
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-after-create-multiples-tei)
 
 </dd>
-  <dd>* Tracked entity instance sync
+  <dd>* Sync Tracked entity instance
 
-  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#tracked-entity-instance-sync)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-tracked-entity-instance)
 
 </dd>
 </dl>
@@ -1361,7 +1361,7 @@ Body:
 And continue with this calls: https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button
 
 
-# Tracked entity instance sync
+# Sync Tracked entity instance
 
 
 Sync Tracked Entity Instances if exists:
