@@ -1076,6 +1076,278 @@ https://play.dhis2.org/android-previous1/api/events/GKHBbsN1g5N?fields=created,l
 
 And continue with this calls: https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button
 
+And continue updating teis if exists with this calls:
+
+
+
+# Sync after create multiple Tei(2)
+
+Method Post:
+
+Url: https://play.dhis2.org/android-previous1/api/trackedEntityInstances/?strategy=CREATE_AND_UPDATE
+
+```
+{
+	"trackedEntityInstances": [{
+		"attributes": [{
+			"value": "",
+			"attribute": "A4xFHyieXys"
+		}, {
+			"value": "",
+			"attribute": "AuPLng5hLbE"
+		}, {
+			"value": "",
+			"attribute": "FO4sWYJ64LQ"
+		}, {
+			"value": "",
+			"attribute": "G7vUx908SwP"
+		}, {
+			"value": "",
+			"attribute": "GUOBQt5K2WI"
+		}, {
+			"value": "",
+			"attribute": "H9IlTX2X6SL"
+		}, {
+			"value": "",
+			"attribute": "NDXw0cluzSw"
+		}, {
+			"value": "",
+			"attribute": "OvY4VVhSDeJ"
+		}, {
+			"value": "",
+			"attribute": "P2cwLGskgxn"
+		}, {
+			"value": "",
+			"attribute": "Qo571yj6Zcn"
+		}, {
+			"value": "",
+			"attribute": "RG7uGl4w5Jq"
+		}, {
+			"value": "",
+			"attribute": "VHfUeXpawmE"
+		}, {
+			"value": "",
+			"attribute": "VqEFza8wbwA"
+		}, {
+			"value": "Male",
+			"attribute": "cejWyOfXge6"
+		}, {
+			"value": "",
+			"attribute": "kyIzQsj96BD"
+		}, {
+			"value": "",
+			"attribute": "lw1SqmMlnfh"
+		}, {
+			"value": "",
+			"attribute": "n9nUvfpTsxQ"
+		}, {
+			"value": "",
+			"attribute": "o9odfev2Ty5"
+		}, {
+			"value": "",
+			"attribute": "ruQQnf6rswq"
+		}, {
+			"value": "",
+			"attribute": "spFvx9FndA4"
+		}, {
+			"value": "multiple tei",
+			"attribute": "w75KJ2mc4zz"
+		}, {
+			"value": "4572616472",
+			"attribute": "xs8A6tQJY0s"
+		}, {
+			"value": "1",
+			"attribute": "zDhUuAYrxNC"
+		}],
+		"orgUnit": "DiszpKrYNg8",
+		"relationships": [],
+		"trackedEntity": "nEenWmSyUEp",
+		"trackedEntityInstance": "bi6VzLOVv7e"
+	}, {
+		"attributes": [{
+			"value": "",
+			"attribute": "A4xFHyieXys"
+		}, {
+			"value": "",
+			"attribute": "AuPLng5hLbE"
+		}, {
+			"value": "",
+			"attribute": "FO4sWYJ64LQ"
+		}, {
+			"value": "",
+			"attribute": "G7vUx908SwP"
+		}, {
+			"value": "",
+			"attribute": "GUOBQt5K2WI"
+		}, {
+			"value": "",
+			"attribute": "H9IlTX2X6SL"
+		}, {
+			"value": "",
+			"attribute": "NDXw0cluzSw"
+		}, {
+			"value": "",
+			"attribute": "OvY4VVhSDeJ"
+		}, {
+			"value": "",
+			"attribute": "P2cwLGskgxn"
+		}, {
+			"value": "",
+			"attribute": "Qo571yj6Zcn"
+		}, {
+			"value": "",
+			"attribute": "RG7uGl4w5Jq"
+		}, {
+			"value": "",
+			"attribute": "VHfUeXpawmE"
+		}, {
+			"value": "",
+			"attribute": "VqEFza8wbwA"
+		}, {
+			"value": "Female",
+			"attribute": "cejWyOfXge6"
+		}, {
+			"value": "",
+			"attribute": "kyIzQsj96BD"
+		}, {
+			"value": "",
+			"attribute": "lw1SqmMlnfh"
+		}, {
+			"value": "",
+			"attribute": "n9nUvfpTsxQ"
+		}, {
+			"value": "",
+			"attribute": "o9odfev2Ty5"
+		}, {
+			"value": "",
+			"attribute": "ruQQnf6rswq"
+		}, {
+			"value": "",
+			"attribute": "spFvx9FndA4"
+		}, {
+			"value": "multiple tei 2",
+			"attribute": "w75KJ2mc4zz"
+		}, {
+			"value": "4224985508",
+			"attribute": "xs8A6tQJY0s"
+		}, {
+			"value": "2",
+			"attribute": "zDhUuAYrxNC"
+		}],
+		"orgUnit": "DiszpKrYNg8",
+		"relationships": [],
+		"trackedEntity": "nEenWmSyUEp",
+		"trackedEntityInstance": "vIAXpUei8Nc"
+	}]
+}
+```
+
+https://play.dhis2.org/android-previous1/api/system/info/
+
+Method post
+
+Url: https://play.dhis2.org/android-previous1/api/enrollments/
+
+Body:
+
+```
+{
+	"enrollments": [{
+		"attributes": [{
+			"value": "multiple tei",
+			"attribute": "w75KJ2mc4zz"
+		}, {
+			"value": "1",
+			"attribute": "zDhUuAYrxNC"
+		}, {
+			"value": "Male",
+			"attribute": "cejWyOfXge6"
+		}, {
+			"value": "4572616472",
+			"attribute": "xs8A6tQJY0s"
+		}],
+		"enrollment": "rXtiaU3NDYo",
+		"enrollmentDate": "2017-07-24T01:00:00.000Z",
+		"followup": false,
+		"orgUnit": "DiszpKrYNg8",
+		"program": "ur1Edk5Oe2n",
+		"status": "ACTIVE",
+		"trackedEntityInstance": "bi6VzLOVv7e"
+	}, {
+		"attributes": [{
+			"value": "multiple tei 2",
+			"attribute": "w75KJ2mc4zz"
+		}, {
+			"value": "2",
+			"attribute": "zDhUuAYrxNC"
+		}, {
+			"value": "Female",
+			"attribute": "cejWyOfXge6"
+		}, {
+			"value": "4224985508",
+			"attribute": "xs8A6tQJY0s"
+		}],
+		"enrollment": "KM3M0fwVxUC",
+		"enrollmentDate": "2017-07-24T01:00:00.000Z",
+		"followup": false,
+		"orgUnit": "DiszpKrYNg8",
+		"program": "ur1Edk5Oe2n",
+		"status": "ACTIVE",
+		"trackedEntityInstance": "vIAXpUei8Nc"
+	}]
+}
+```
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+Method post
+
+Url: https://play.dhis2.org/android-previous1/api/events/
+
+Body:
+
+```
+{
+	"events": [{
+		"dataValues": [],
+		"dueDate": "2017-07-24T01:00:00.000Z",
+		"enrollment": "rXtiaU3NDYo",
+		"event": "Wg9OmCrIwX8",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "ur1Edk5Oe2n",
+		"programStage": "ZkbAXlQUYJG",
+		"status": "SCHEDULE",
+		"trackedEntityInstance": "bi6VzLOVv7e",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}, {
+		"dataValues": [],
+		"dueDate": "2017-07-24T01:00:00.000Z",
+		"enrollment": "KM3M0fwVxUC",
+		"event": "u3DE3nCzsf1",
+		"orgUnit": "DiszpKrYNg8",
+		"program": "ur1Edk5Oe2n",
+		"programStage": "ZkbAXlQUYJG",
+		"status": "SCHEDULE",
+		"trackedEntityInstance": "vIAXpUei8Nc",
+		"coordinate": {
+			"latitude": null,
+			"longitude": null
+		}
+	}]
+}
+```
+
+ https://play.dhis2.org/android-previous1/api/system/info/
+
+
+And continue with this calls: https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button
+
+
+# Sync local tei if exists:
+
 
  https://play.dhis2.org/android-previous1/api/trackedEntityAttributes/xs8A6tQJY0s/generateAndReserve?numberToReserve=2
 
@@ -1108,7 +1380,5 @@ https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=
 https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=uhubxsfLanV&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:58:45.352Z
 
 https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=COMPLETED&trackedEntityInstance=uhubxsfLanV&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:58:45.352Z
-
-
 
 
