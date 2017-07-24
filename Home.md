@@ -19,54 +19,83 @@ Here we will describe the API calls the app is doing against the server
 
 <dl>
   <dt>Actions</dt>
-  <dd>* Update Event
+  <dd>* Click on sync button
 
-  [Link]( )
-
-</dd>
-  <dd>* Swipe down or Sync button on settings
-
-  [Link]( )
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button)
 
 </dd>
-</dd>
-  <dd>* Sync remotely remove events
+  <dd>* Automatic sync (every 1min, 15 min, 1 hour..)
 
-  [Link]( )
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button)
 
 </dd>
 </dd>
-  <dd>* Automatic sync repeteable (1 min, 15 min, 1 hour)
+  <dd>* Search TrackedEntityAttribute
 
-  [Link]( )
-
-</dd>
-</dd>
-  <dd>* Post event clicking in the diskette.
-
-  [Link]( )
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#search-trackedentityattribute)
 
 </dd>
 </dd>
-  <dd>* Sync multiple events using swipe down.
+  <dd>* Pull TrackedEntityAttribute
 
-  [Link]( )
-
-</dd>
-</dd>
-  <dd>* Force close and open the app.
-
-  [Link]( )
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#pull-trackedentityattribute)
 
 </dd>
 </dd>
-  <dd>* Update Tracked entity attribute
-  [Link]( )
+  <dd>* Pull multiple TrackedEntityAttributes in a single action.
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#pull-multiple-trackedentityattributes-in-a-single-action)
+
+</dd>
+</dd>
+  <dd>* New trackedEntityInstance
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#new-trackedentityinstance)
+
+</dd>
+</dd>
+  <dd>* Update enrollment
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-enrollment)
+
+</dd>
+</dd>
+  <dd>* Update tracked entity attribute (swip down)
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-tracked-entity-attribute-swip-down)
+
+</dd>
+
+
+</dd>
+</dd>
+  <dd>* Update event
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-event)
 
 </dd>
 </dl>
 
+</dd>
+</dd>
+  <dd>* sync a trackedentity with some enrollments and events
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-a-trackedentity-with-some-enrollments-and-events)
 
+</dd>
+</dl>
+
+</dd>
+</dd>
+  <dd>* Sync after create multiples Tei
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-after-create-multiples-tei)
+
+</dd>
+</dl>
+</dd>
+</dd>
+  <dd>* Tracked entity instance sync
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#tracked-entity-instance-sync)
+
+</dd>
+</dl>
 
 # Login:
 
@@ -141,6 +170,9 @@ https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fiel
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
+continue with the tracked entity instance sync. [here](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#tracked-entity-instance-sync)
+
+
 # Automatic sync (every 1min, 15 min, 1 hour..)
 
  https://play.dhis2.org/android-previous1/api/system/info/
@@ -164,7 +196,8 @@ https://play.dhis2.org/android-previous1/api/programRuleActions?paging=false&fie
 https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:22:15.130Z
 
 https://play.dhis2.org/android-previous1/api/system/info/
-continue with the tracked entity instance sync.-
+
+continue with the tracked entity instance sync. [here](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#tracked-entity-instance-sync)
 
 # Search TrackedEntityAttribute
 
@@ -1078,7 +1111,7 @@ And continue with this calls: https://github.com/EyeSeeTea/dhis2-android-tracker
 
 
 
-# Sync after create multiple Tei(2)
+# Sync after create multiples Tei
 
 Method Post:
 
