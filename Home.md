@@ -1027,9 +1027,12 @@ the response was:
  }
 ```
 
-In this case the events will be posted one by one.
-
 for each not pushed event:
+
+In this case one of the events will be pushed with Post method.
+
+The next try will be with all the events in a single call to api/events.
+
 
 https://play.dhis2.org/android-previous1/api/events/CEqJFjZsTH5
 
