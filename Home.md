@@ -165,6 +165,24 @@ https://play.dhis2.org/android-previous1/api/relationshipTypes?paging=false&fiel
 
 https://play.dhis2.org/android-previous1/api/system/info/
 
+Sync Tracked Entity Instances if exists:
+
+ https://play.dhis2.org/android-previous1/api/trackedEntityAttributes/xs8A6tQJY0s/generateAndReserve?numberToReserve=2
+
+for each tracked Entity Instance in local DB:
+
+
+ https://play.dhis2.org/android-previous1/api/trackedEntityInstances/PQfMcpmXeFE
+
+https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
+
+events for each program and tracked entity:
+
+https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
+
+Enrollments for each program and tracked entity:
+
+https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=UtDZmrX5lSd&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:57:04.046Z
 
 # Search TrackedEntityAttribute
 
@@ -1076,8 +1094,6 @@ https://play.dhis2.org/android-previous1/api/events/GKHBbsN1g5N?fields=created,l
 
 And continue with this calls: https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button
 
-And continue updating teis if exists with this calls:
-
 
 
 # Sync after create multiple Tei(2)
@@ -1344,41 +1360,3 @@ Body:
 
 
 And continue with this calls: https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button
-
-
-# Sync local tei if exists:
-
-
- https://play.dhis2.org/android-previous1/api/trackedEntityAttributes/xs8A6tQJY0s/generateAndReserve?numberToReserve=2
-
- https://play.dhis2.org/android-previous1/api/trackedEntityInstances/PQfMcpmXeFE
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=ur1Edk5Oe2n&programStatus=ACTIVE&trackedEntityInstance=PQfMcpmXeFE&fields=[:all]&filter=lastUpdated:gt:2017-07-21T01:01:20.140Z
-
-https://play.dhis2.org/android-previous1/api/trackedEntityInstances/UtDZmrX5lSd
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=UtDZmrX5lSd&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:57:04.046Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=UtDZmrX5lSd&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:57:04.046Z
-
-https://play.dhis2.org/android-previous1/api/trackedEntityInstances/nRcbpL1q9KL
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=nRcbpL1q9KL&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:57:54.955Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=nRcbpL1q9KL&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:57:54.955Z
-
-https://play.dhis2.org/android-previous1/api/trackedEntityInstances/uhubxsfLanV
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=uhubxsfLanV&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:58:45.352Z
-
-https://play.dhis2.org/android-previous1/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=uhubxsfLanV&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:58:45.352Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=uhubxsfLanV&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:58:45.352Z
-
-https://play.dhis2.org/android-previous1/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=COMPLETED&trackedEntityInstance=uhubxsfLanV&fields=[:all]&filter=lastUpdated:gt:2017-07-21T00:58:45.352Z
-
-
