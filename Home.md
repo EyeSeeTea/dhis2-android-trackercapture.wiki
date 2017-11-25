@@ -1,5 +1,84 @@
 
+# Program rule fragment workflow diagrams
+
+<dl>
+  <dt>Thread</dt>
+  <dd>1. Common thread (Except ProgramOverviewFragment)
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#thread)
+
+  </dd>
+</dl>
+
+<dl>
+  <dt>Enrollment</dt>
+  <dd>1. EnrollmentDataEntryFragment workflow
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#enrollment)
+
+  </dd>
+  <dd>2. EnrollmentDataEntryFragment actions
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#enrollment-actions)
+
+  </dd>
+</dl>
+<dl>
+  <dt>Program</dt>
+  <dd>1. ProgramOverviewFragment workflow
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#program)
+
+  </dd>
+  <dd>2. ProgramOverviewFragment actions
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#program-actions)
+
+  </dd>
+</dl>
+
+<dl>
+  <dt>Event</dt>
+  <dd>1. EventDataEntryFragment workflow
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#event)
+
+  </dd>
+  <dd>2. EventDataEntryFragment actions
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#event-actions)
+
+  </dd>
+</dl>
+<dl>
+  <dt>TrackedEntityInstanceProfile</dt>
+  <dd>1. TrackedEntityInstanceProfileFragment workflow
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#trackedentityinstanceprofile)
+
+  </dd>
+  <dd>2. TrackedEntityInstanceProfileFragment actions
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#trackedentityinstanceprofile-actions)
+
+  </dd>
+</dl>
+<dl>
+  <dt>TrackedEntityInstanceDataEntryFragment</dt>
+  <dd>1. TrackedEntityInstanceDataEntryFragment workflow
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#trackedentityinstancedataentry)
+
+  </dd>
+  <dd>2. TrackedEntityInstanceDataEntryFragment actions
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#trackedentityinstancedataentry-actions)
+
+  </dd>
+</dl>
+
 # API benchmark
+
 Here we will describe the API calls the app is doing against the server
 
 # Index
