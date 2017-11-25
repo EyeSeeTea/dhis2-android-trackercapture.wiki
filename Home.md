@@ -1,5 +1,5 @@
 # API benchmark
-Go  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#api-benchmark)
+Go  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#api-benchmark-1)
 
 # Diagrams
 
