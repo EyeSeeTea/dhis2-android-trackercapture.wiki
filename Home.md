@@ -1,3 +1,9 @@
+# API benchmark
+Go  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#api-benchmark)
+
+# Diagrams
+
+Go  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#program-rule-fragment-workflow-diagrams)
 
 # Program rule fragment workflow diagrams
 
