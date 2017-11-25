@@ -91,7 +91,7 @@
 
 ![](https://user-images.githubusercontent.com/5302538/33226362-5e37d55c-d18c-11e7-9a42-683bb9f7970b.png)
 
-# Enrollment action
+# Enrollment actions
 
 ![](https://user-images.githubusercontent.com/5302538/33226377-7b8772de-d18c-11e7-999c-52adc7a43be5.png)
 
@@ -99,9 +99,33 @@
 
 ![](https://user-images.githubusercontent.com/5302538/33226382-8b5ac53a-d18c-11e7-9cc8-972c11730c08.png)
 
-# Program action
+# Program actions
 
 ![](https://user-images.githubusercontent.com/5302538/33226383-906c4602-d18c-11e7-8998-2f84303b9506.png)
+
+# Event
+
+![](https://user-images.githubusercontent.com/5302538/33226364-611e7d52-d18c-11e7-9f8f-88fe13925ebd.png)
+
+# Event actions
+
+![](https://user-images.githubusercontent.com/5302538/33226502-a13d5a4a-d18f-11e7-8e0c-e7fcf3a674bd.png)
+
+# TrackedEntityInstanceProfile
+
+![](https://user-images.githubusercontent.com/5302538/33226368-6750e5ca-d18c-11e7-8597-cf5ea71751fe.png)
+
+# TrackedEntityInstanceProfile actions
+
+![](https://user-images.githubusercontent.com/5302538/33226373-71aa8396-d18c-11e7-9512-5851121e62e4.png)
+
+# TrackedEntityInstanceDataEntry
+
+![](https://user-images.githubusercontent.com/5302538/33226367-650f59e0-d18c-11e7-9d81-12eabe70cc88.png)
+
+# TrackedEntityInstanceDataEntry actions
+
+![](https://user-images.githubusercontent.com/5302538/33226375-77049958-d18c-11e7-94a6-f036b491ed4e.png)
 
 # API benchmark
 
