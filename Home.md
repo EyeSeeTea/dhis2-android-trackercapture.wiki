@@ -1,9 +1,9 @@
 # API benchmark
-Go  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#api-benchmark-1)
+[Move to benchmark](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#api-benchmark-1)
 
 # Diagrams
 
-Go  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#program-rule-fragment-workflow-diagrams)
+[Move to diagrams](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#program-rule-fragment-workflow-diagrams)
 
 # Program rule fragment workflow diagrams
 
@@ -82,6 +82,26 @@ Go  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#progra
 
   </dd>
 </dl>
+
+# Thread
+
+![](https://user-images.githubusercontent.com/5302538/33226387-9d3d04f2-d18c-11e7-8de8-ac6215d8c7ec.png)
+
+# Enrollment
+
+![](https://user-images.githubusercontent.com/5302538/33226362-5e37d55c-d18c-11e7-9a42-683bb9f7970b.png)
+
+# Enrollment action
+
+![](https://user-images.githubusercontent.com/5302538/33226377-7b8772de-d18c-11e7-999c-52adc7a43be5.png)
+
+# Program
+
+![](https://user-images.githubusercontent.com/5302538/33226382-8b5ac53a-d18c-11e7-9cc8-972c11730c08.png)
+
+# Program action
+
+![](https://user-images.githubusercontent.com/5302538/33226383-906c4602-d18c-11e7-8998-2f84303b9506.png)
 
 # API benchmark
 
