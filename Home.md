@@ -388,13 +388,21 @@ https://play.dhis2.org/android-previous1/api/trackedEntityInstances?skipPaging=t
 
 For each tracked entity attribute, and tei enrollment, and enrollment event:
 
- HTTP GET https://play.dhis2.org/android-previous2/api/system/info/
- HTTP GET https://play.dhis2.org/android-previous2/api/trackedEntityInstances/FcA5liuWG0x
- HTTP GET https://play.dhis2.org/android-previous2/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=FcA5liuWG0x&fields=%5B%3Aall%5D
- HTTP GET https://play.dhis2.org/android-previous2/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=FcA5liuWG0x&fields=%5B%3Aall%5D
- HTTP GET https://play.dhis2.org/android-previous2/api/system/info/
- HTTP GET https://play.dhis2.org/android-previous2/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=FcA5liuWG0x&filter=lastUpdated%3Agt%3A2018-03-19T18%3A53%3A12.266Z&fields=%5B%3Aall%5D
- HTTP GET https://play.dhis2.org/android-previous2/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=FcA5liuWG0x&filter=lastUpdated%3Agt%3A2018-03-19T18%3A53%3A12.266Z&fields=%5B%3Aall%5D
+ https://play.dhis2.org/android-previous2/api/system/info/
+
+ https://play.dhis2.org/android-previous2/api/trackedEntityInstances/FcA5liuWG0x
+
+  https://play.dhis2.org/android-previous2/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=FcA5liuWG0x&fields=%5B%3Aall%5D
+
+https://play.dhis2.org/android-previous2/api/events?
+skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=FcA5liuWG0x&fields=%5B%3Aall%5D
+
+https://play.dhis2.org/android-previous2/api/system/info/
+
+https://play.dhis2.org/android-previous2/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=FcA5liuWG0x&filter=lastUpdated%3Agt%3A2018-03-19T18%3A53%3A12.266Z&fields=%5B%3Aall%5D
+
+https://play.dhis2.org/android-previous2/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=FcA5liuWG0x&filter=lastUpdated%3Agt%3A2018-03-19T18%3A53%3A12.266Z&fields=%5B%3Aall%5D
+
 
 # Pull TrackedEntityAttribute
 
