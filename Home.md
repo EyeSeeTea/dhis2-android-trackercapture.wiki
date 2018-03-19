@@ -139,10 +139,19 @@ Here we will describe the API calls the app is doing against the server
   <dt>Login</dt>
   <dd>1. User login call.
 
+    Blocking level: Priority Low, but user is totally blocked as expected, Fast.
+
+    The user needs the server response to login again if the credentials was wrong, or to continue with the next 
+    step(pull) before use the app.
+
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#login)
 
   </dd>
   <dd>2. Pull
+
+  Blocking level: Priority Low but user is blocked as expected, Slowest.
+  If pull fail the user is moved to loginactivity.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#pull-metadata)
 
@@ -153,60 +162,86 @@ Here we will describe the API calls the app is doing against the server
   <dt>Actions</dt>
   <dd>* Click on sync button
 
+
+  Blocking level: None. The user can use the app.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button)
 
 </dd>
   <dd>* Automatic sync (every 1min, 15 min, 1 hour..)
+
+  Blocking level: None. The user can use the app.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button)
 
 </dd> 
   <dd>* Search TrackedEntityAttribute
 
+  Blocking level: Medium. The user will need wait to the tei download if is searching a tei  when creating a tei relation.
+  But the user can use the app 100% if is searching teis in the search fragment.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#search-trackedentityattribute)
 
 </dd> 
   <dd>* Pull TrackedEntityAttribute
+
+  Blocking level: None. The user can use the app.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#pull-trackedentityattribute)
 
 </dd> 
   <dd>* Pull multiple TrackedEntityAttributes in a single action.
 
+  Blocking level: None. The user can use the app.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#pull-multiple-trackedentityattributes-in-a-single-action)
 
 </dd> 
   <dd>* New trackedEntityInstance
+  
+  Blocking level: None. The user can use the app.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#new-trackedentityinstance)
 
 </dd> 
   <dd>* Update enrollment
 
+  Blocking level: None. The user can use the app.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-enrollment)
 
 </dd> 
   <dd>* Update tracked entity attribute (swipe down)
+
+  Blocking level: None. The user can use the app.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-tracked-entity-attribute-swipe-down)
 
 </dd> 
   <dd>* Update event
 
+  Blocking level: None. The user can use the app.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#update-event)
 
 </dd>
   <dd>* sync a trackedentity with some enrollments and events
+
+  Blocking level: None. The user can use the app.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-a-trackedentity-with-some-enrollments-and-events)
 
 </dd>
   <dd>* Sync after create multiples Tei
 
+  Blocking level: None. The user can use the app.
+
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-after-create-multiples-tei)
 
 </dd>
   <dd>* Sync Tracked entity instance
+
+  Blocking level: None. The user can use the app.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#sync-tracked-entity-instance)
 
