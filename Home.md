@@ -175,14 +175,22 @@ Here we will describe the API calls the app is doing against the server
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#click-on-sync-button)
 
 </dd> 
-  <dd>* Search TrackedEntityAttribute
+  <dd>* Search TrackedEntityAttribute from search fragment
 
-  Blocking level: Medium. The user will need wait to the tei download if is searching a tei  when creating a tei relation.
-  But the user can use the app 100% if is searching teis in the search fragment.
+  Blocking level: None. The user can use the app 100% if is searching teis in the search fragment.
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#search-trackedentityattribute)
 
 </dd> 
+
+  <dd>* Search TrackedEntityAttribute from new relation dialog
+
+  Blocking level: Medium. Progressbar is shown. The user need wait.
+
+  [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#search-trackedentityattribute-from-dialog)
+
+</dd> 
+
   <dd>* Pull TrackedEntityAttribute
 
   Blocking level: None. The user can use the app.
@@ -375,6 +383,18 @@ filter=UID:EQ:VALUE&UID2:EQ:VALUE2
 Or without filters:
 
 https://play.dhis2.org/android-previous1/api/trackedEntityInstances?skipPaging=true&ouMode=ACCESSIBLE&ou=DiszpKrYNg8&program=IpHINAT79UW
+
+# Search TrackedEntityAttribute from dialog
+
+For each tracked entity attribute, and tei enrollment, and enrollment event:
+
+ HTTP GET https://play.dhis2.org/android-previous2/api/system/info/
+ HTTP GET https://play.dhis2.org/android-previous2/api/trackedEntityInstances/FcA5liuWG0x
+ HTTP GET https://play.dhis2.org/android-previous2/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=FcA5liuWG0x&fields=%5B%3Aall%5D
+ HTTP GET https://play.dhis2.org/android-previous2/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=FcA5liuWG0x&fields=%5B%3Aall%5D
+ HTTP GET https://play.dhis2.org/android-previous2/api/system/info/
+ HTTP GET https://play.dhis2.org/android-previous2/api/enrollments?skipPaging=true&ouMode=ACCESSIBLE&trackedEntityInstance=FcA5liuWG0x&filter=lastUpdated%3Agt%3A2018-03-19T18%3A53%3A12.266Z&fields=%5B%3Aall%5D
+ HTTP GET https://play.dhis2.org/android-previous2/api/events?skipPaging=true&ouMode=ACCESSIBLE&program=IpHINAT79UW&programStatus=ACTIVE&trackedEntityInstance=FcA5liuWG0x&filter=lastUpdated%3Agt%3A2018-03-19T18%3A53%3A12.266Z&fields=%5B%3Aall%5D
 
 # Pull TrackedEntityAttribute
 
