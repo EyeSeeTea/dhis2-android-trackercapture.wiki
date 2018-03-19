@@ -139,10 +139,10 @@ Here we will describe the API calls the app is doing against the server
   <dt>Login</dt>
   <dd>1. User login call.
 
-    Blocking level: Priority Low, but user is totally blocked as expected, Fast.
+  Blocking level: Priority Low, but user is totally blocked as expected, Fast.
 
-    The user needs the server response to login again if the credentials was wrong, or to continue with the next 
-    step(pull) before use the app.
+  The user needs the server response to login again if the credentials was wrong, or to continue with the next 
+  step(pull) before use the app.
 
 
   [Link](https://github.com/EyeSeeTea/dhis2-android-trackercapture/wiki#login)
